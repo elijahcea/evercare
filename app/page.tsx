@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Expertise } from "@/components/expertise";
 import { Hero } from "@/components/hero";
 import { StatsBar } from "@/components/stats-bar";
@@ -20,16 +21,25 @@ export default function Home() {
           <h2 className="mt-3 text-2xl font-bold text-slate-900 sm:text-3xl">
             Talk with an EverCare Agency agent
           </h2>
-          <p className="mt-4 text-slate-500">
+          <p className="mt-4 text-base text-slate-600">
             Have questions about Medicare or ACA coverage? Call a licensed
-            insurance agent during business hours ({SITE.hours}).
+            insurance agent during business hours ({SITE.hours}), or send us
+            your information and we&apos;ll reach out to you.
           </p>
-          <a
-            href={`tel:${SITE.phoneTel}`}
-            className="mt-6 inline-flex rounded-lg bg-blue-600 px-5 py-3 text-sm font-semibold text-white hover:bg-blue-700"
-          >
-            Call {PHONE_LABEL}
-          </a>
+          <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
+            <a
+              href={`tel:${SITE.phoneTel}`}
+              className="inline-flex rounded-lg bg-brand-blue px-5 py-3 text-sm font-semibold text-white hover:bg-brand-blue-dark"
+            >
+              Call {PHONE_LABEL}
+            </a>
+            <Link
+              href="/contact"
+              className="inline-flex rounded-lg border border-brand-blue px-5 py-3 text-sm font-semibold text-brand-blue hover:bg-brand-blue/10"
+            >
+              Send Your Information
+            </Link>
+          </div>
         </div>
       </section>
     </main>
