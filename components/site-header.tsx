@@ -1,63 +1,16 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import { Logo } from "@/components/logo";
 import { PHONE_LABEL, SITE } from "@/lib/site";
 
 const navItems = [
-  {
-    label: "Medicare",
-    href: "#medicare",
-    children: [
-      { label: "Medicare Advantage", href: "#medicare" },
-      { label: "Medicare Supplement", href: "#medicare" },
-      { label: "Prescription Drug Plans", href: "#medicare" },
-    ],
-  },
-  {
-    label: "ACA Insurance",
-    href: "#aca",
-    children: [
-      { label: "Individual & Family Plans", href: "#aca" },
-      { label: "Special Enrollment", href: "#aca" },
-      { label: "Tax Credits & Subsidies", href: "#aca" },
-    ],
-  },
-  { label: "Blog", href: "#contact" },
-  {
-    label: "About Us",
-    href: "#contact",
-    children: [
-      { label: "Our Story", href: "#contact" },
-      { label: "Licensed Agents", href: "#contact" },
-    ],
-  },
-  {
-    label: "Get Help",
-    href: "#contact",
-    children: [
-      { label: "Talk to an Agent", href: `tel:${SITE.phoneTel}` },
-      { label: "FAQs", href: "#contact" },
-    ],
-  },
+  { label: "Home", href: "/" },
+  { label: "Carriers & Plans", href: "/carriers" },
+  { label: "About Us", href: "/about" },
+  { label: "Contact Us", href: "/contact" },
 ];
-
-function Chevron({ className }: { className?: string }) {
-  return (
-    <svg
-      aria-hidden="true"
-      viewBox="0 0 20 20"
-      fill="currentColor"
-      className={className}
-    >
-      <path
-        fillRule="evenodd"
-        d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 11.17l3.71-3.94a.75.75 0 1 1 1.08 1.04l-4.25 4.5a.75.75 0 0 1-1.08 0l-4.25-4.5a.75.75 0 0 1 .02-1.06Z"
-        clipRule="evenodd"
-      />
-    </svg>
-  );
-}
 
 function PhoneIcon({ className }: { className?: string }) {
   return (
@@ -83,7 +36,7 @@ export function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-50 bg-white shadow-sm">
-      <div className="bg-blue-600 px-4 py-2 text-center text-xs text-white sm:text-sm">
+      <div className="bg-brand-blue px-4 py-2 text-center text-xs text-white sm:text-sm">
         <p>
           Speak to a Licensed Insurance Agent —{" "}
           <a href={`tel:${SITE.phoneTel}`} className="underline underline-offset-2">
@@ -96,72 +49,46 @@ export function SiteHeader() {
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
         <Logo />
 
-        <nav className="hidden items-center gap-6 lg:flex" aria-label="Primary">
-          {navItems.map((item) =>
-            item.children ? (
-              <div key={item.label} className="group relative">
-                <a
-                  href={item.href}
-                  className="inline-flex items-center gap-1 text-sm font-medium text-slate-700 hover:text-blue-600"
-                >
-                  {item.label}
-                  <Chevron className="h-4 w-4 text-slate-400" />
-                </a>
-                <div className="invisible absolute left-1/2 top-full z-20 w-56 -translate-x-1/2 pt-3 opacity-0 transition group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
-                  <ul className="rounded-xl border border-slate-100 bg-white py-2 shadow-lg">
-                    {item.children.map((child) => (
-                      <li key={child.label}>
-                        <a
-                          href={child.href}
-                          className="block px-4 py-2 text-sm text-slate-600 hover:bg-slate-50 hover:text-blue-600"
-                        >
-                          {child.label}
-                        </a>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              </div>
-            ) : (
-              <a
-                key={item.label}
-                href={item.href}
-                className="text-sm font-medium text-slate-700 hover:text-blue-600"
-              >
-                {item.label}
-              </a>
-            ),
-          )}
+        <nav className="hidden items-center gap-8 lg:flex" aria-label="Primary">
+          {navItems.map((item) => (
+            <Link
+              key={item.href}
+              href={item.href}
+              className="text-base font-medium text-slate-700 hover:text-brand-blue"
+            >
+              {item.label}
+            </Link>
+          ))}
         </nav>
 
         <div className="flex items-center gap-3">
           <a
             href={`tel:${SITE.phoneTel}`}
-            className="hidden items-center gap-2 text-sm font-semibold text-blue-600 xl:inline-flex"
+            className="hidden items-center gap-2 text-base font-semibold text-brand-blue xl:inline-flex"
           >
-            <PhoneIcon className="h-4 w-4" />
+            <PhoneIcon className="h-5 w-5" />
             {PHONE_LABEL}
           </a>
-          <a
-            href="#contact"
-            className="hidden rounded-lg bg-blue-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-blue-700 sm:inline-flex"
+          <Link
+            href="/contact"
+            className="hidden rounded-lg bg-brand-blue px-4 py-2.5 text-sm font-semibold text-white hover:bg-brand-blue-dark sm:inline-flex"
           >
             Contact Us
-          </a>
+          </Link>
           <button
             type="button"
-            className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-slate-200 text-slate-700 lg:hidden"
+            className="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-slate-200 text-slate-700 lg:hidden"
             aria-expanded={open}
             aria-controls="mobile-nav"
             onClick={() => setOpen((value) => !value)}
           >
             <span className="sr-only">{open ? "Close menu" : "Open menu"}</span>
             {open ? (
-              <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2">
+              <svg viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="2">
                 <path strokeLinecap="round" d="M6 18 18 6M6 6l12 12" />
               </svg>
             ) : (
-              <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2">
+              <svg viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="2">
                 <path strokeLinecap="round" d="M4 7h16M4 12h16M4 17h16" />
               </svg>
             )}
@@ -175,40 +102,26 @@ export function SiteHeader() {
           className="border-t border-slate-100 bg-white px-4 py-4 lg:hidden"
           aria-label="Mobile"
         >
-          <ul className="space-y-3">
+          <ul className="space-y-1">
             {navItems.map((item) => (
-              <li key={item.label}>
-                <a
+              <li key={item.href}>
+                <Link
                   href={item.href}
-                  className="block text-base font-medium text-slate-800"
+                  className="block rounded-lg px-2 py-3 text-lg font-medium text-slate-800 hover:bg-slate-50"
                   onClick={() => setOpen(false)}
                 >
                   {item.label}
-                </a>
-                {item.children ? (
-                  <ul className="mt-2 space-y-1 border-l border-slate-200 pl-3">
-                    {item.children.map((child) => (
-                      <li key={child.label}>
-                        <a
-                          href={child.href}
-                          className="block py-1 text-sm text-slate-500"
-                          onClick={() => setOpen(false)}
-                        >
-                          {child.label}
-                        </a>
-                      </li>
-                    ))}
-                  </ul>
-                ) : null}
+                </Link>
               </li>
             ))}
           </ul>
           <a
-            href="#contact"
-            className="mt-4 flex items-center justify-center rounded-lg bg-blue-600 px-4 py-2.5 text-sm font-semibold text-white sm:hidden"
+            href={`tel:${SITE.phoneTel}`}
+            className="mt-4 flex items-center justify-center gap-2 rounded-lg border border-brand-blue px-4 py-3 text-base font-semibold text-brand-blue"
             onClick={() => setOpen(false)}
           >
-            Contact Us
+            <PhoneIcon className="h-5 w-5" />
+            Call {PHONE_LABEL}
           </a>
         </nav>
       ) : null}

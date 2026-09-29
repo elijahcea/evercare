@@ -3,7 +3,7 @@ function CheckItem({ children, dark }: { children: string; dark?: boolean }) {
     <li className="flex items-center gap-3">
       <span
         className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full ${
-          dark ? "bg-blue-500/20 text-blue-300" : "bg-blue-50 text-blue-600"
+          dark ? "bg-brand-blue/20 text-brand-blue" : "bg-brand-blue/10 text-brand-blue"
         }`}
       >
         <svg viewBox="0 0 24 24" className="h-3.5 w-3.5" fill="none" stroke="currentColor" strokeWidth="2.5">
@@ -20,13 +20,13 @@ export function Expertise() {
     <section id="plans" className="scroll-mt-28 bg-white px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
       <div className="mx-auto max-w-7xl">
         <div className="mx-auto max-w-2xl text-center">
-          <p className="inline-flex rounded-full bg-blue-50 px-3 py-1 text-xs font-semibold tracking-wide text-blue-700">
+          <p className="inline-flex rounded-full bg-brand-blue/10 px-3 py-1 text-xs font-semibold tracking-wide text-brand-blue-dark">
             WHAT WE OFFER
           </p>
           <h2 className="mt-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
             Two Areas of Expertise
           </h2>
-          <p className="mt-4 text-base leading-7 text-slate-500">
+          <p className="mt-4 text-base leading-7 text-slate-600">
             EverCare Agency specializes in helping people compare Medicare and ACA
             health insurance options so they can enroll with confidence.
           </p>
@@ -35,7 +35,7 @@ export function Expertise() {
         <div className="mt-12 grid gap-6 lg:grid-cols-2">
           <article
             id="medicare"
-            className="flex scroll-mt-28 flex-col rounded-3xl bg-[#0B2341] p-7 text-white shadow-sm sm:p-9"
+            className="flex scroll-mt-28 flex-col rounded-3xl bg-brand-blue-dark p-7 text-white shadow-sm sm:p-9"
           >
             <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-white/10">
               <svg viewBox="0 0 24 24" className="h-7 w-7" fill="none">
@@ -45,7 +45,7 @@ export function Expertise() {
                 <path d="M8 4.5h8v3H8z" fill="#f87171" />
               </svg>
             </div>
-            <p className="w-fit rounded-full bg-blue-500/20 px-3 py-1 text-[11px] font-semibold tracking-wide text-sky-300">
+            <p className="w-fit rounded-full bg-brand-blue/20 px-3 py-1 text-[11px] font-semibold tracking-wide text-brand-blue">
               PRIMARY SPECIALTY
             </p>
             <h3 className="mt-4 text-2xl font-bold">Medicare</h3>
@@ -59,8 +59,8 @@ export function Expertise() {
               <CheckItem dark>Prescription Drug Coverage (Part D)</CheckItem>
             </ul>
             <a
-              href="#medicare"
-              className="mt-8 inline-flex items-center gap-1 text-sm font-semibold text-blue-300 hover:text-white"
+              href="/carriers#medicare"
+              className="mt-8 inline-flex items-center gap-1 text-sm font-semibold text-brand-blue hover:text-white"
             >
               Explore Medicare
               <span aria-hidden="true">→</span>
@@ -71,7 +71,7 @@ export function Expertise() {
             id="aca"
             className="flex scroll-mt-28 flex-col rounded-3xl border border-slate-200 bg-white p-7 shadow-sm sm:p-9"
           >
-            <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-blue-50 text-blue-600">
+            <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-brand-blue/10 text-brand-blue">
               <svg viewBox="0 0 24 24" className="h-7 w-7" fill="none" stroke="currentColor" strokeWidth="1.6">
                 <path
                   strokeLinecap="round"
@@ -81,7 +81,7 @@ export function Expertise() {
               </svg>
             </div>
             <h3 className="text-2xl font-bold text-slate-900">ACA Health Insurance</h3>
-            <p className="mt-3 text-sm leading-6 text-slate-500">
+            <p className="mt-3 text-sm leading-6 text-slate-600">
               Find Affordable Care Act plans for individuals and families, including
               help with special enrollment periods and premium tax credits.
             </p>
@@ -91,8 +91,8 @@ export function Expertise() {
               <CheckItem>Premium Tax Credits &amp; Subsidies</CheckItem>
             </ul>
             <a
-              href="#aca"
-              className="mt-8 inline-flex items-center gap-1 text-sm font-semibold text-blue-600 hover:text-blue-800"
+              href="/carriers#aca"
+              className="mt-8 inline-flex items-center gap-1 text-sm font-semibold text-brand-blue hover:text-brand-blue-dark"
             >
               Explore ACA Health Insurance
               <span aria-hidden="true">→</span>

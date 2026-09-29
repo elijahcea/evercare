@@ -55,13 +55,13 @@ const stats = [
 
 export function StatsBar() {
   return (
-    <section className="bg-blue-600">
+    <section className="bg-brand-blue">
       <div className="mx-auto grid max-w-7xl grid-cols-2 gap-8 px-4 py-10 sm:px-6 lg:grid-cols-4 lg:px-8 lg:py-12">
         {stats.map((stat) => (
           <div key={stat.label} className="flex flex-col items-center text-center text-white">
             <span className="mb-3">{stat.icon}</span>
             <p className="text-xl font-bold sm:text-2xl">{stat.value}</p>
-            <p className="mt-1 text-sm text-blue-100">{stat.label}</p>
+            <p className="mt-1 text-sm text-white/80">{stat.label}</p>
           </div>
         ))}
       </div>
