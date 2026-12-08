@@ -7,16 +7,15 @@ export function Hero() {
       <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 py-12 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:px-8 lg:py-16">
         <div>
           <p className="inline-flex items-center gap-2 rounded-full bg-brand-blue/10 px-3 py-1 text-xs font-semibold tracking-wide text-brand-blue-dark">
-            <span className="h-1.5 w-1.5 rounded-full bg-brand-blue" />
-            MEET EVERCARE AGENCY
+            WELCOME TO EVERCARE AGENCY
           </p>
           <h1 className="mt-5 text-4xl font-bold tracking-tight text-brand-blue sm:text-5xl lg:text-[3.25rem] lg:leading-[1.15]">
-            Guided Healthcare Options
+            Expert Healthcare Guidance, Devoted to You
           </h1>
           <p className="mt-5 max-w-xl text-base leading-7 text-slate-600 sm:text-lg">
             Give us a call and a licensed agent will help you compare Medicare
-            plans from multiple carriers to find coverage that fits your
-            healthcare needs — at no cost to you.
+            plans from multiple carriers to find quality coverage that fits your
+            healthcare needs. We&apos;re here to help — at no cost to you.
           </p>
 
           <a
@@ -56,16 +55,29 @@ export function Hero() {
             />
           </div>
 
-
           <div className="absolute bottom-8 right-0 hidden max-w-[220px] items-start gap-3 rounded-xl bg-white px-4 py-3 shadow-lg sm:flex lg:-right-4">
             <span className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-emerald-50 text-emerald-600">
-              <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2.5">
-                <path strokeLinecap="round" strokeLinejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+              <svg
+                viewBox="0 0 24 24"
+                className="h-4 w-4"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2.5"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  d="m4.5 12.75 6 6 9-13.5"
+                />
               </svg>
             </span>
             <div>
-              <p className="text-sm font-bold text-emerald-600">No Cost to You</p>
-              <p className="mt-0.5 text-xs text-slate-500">No obligation to enroll</p>
+              <p className="text-sm font-bold text-emerald-600">
+                No Cost to You
+              </p>
+              <p className="mt-0.5 text-xs text-slate-500">
+                No obligation to enroll
+              </p>
             </div>
           </div>
         </div>
