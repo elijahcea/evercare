@@ -10,10 +10,28 @@
   --color-foreground: var(--foreground);
   --color-brand-blue: #0c8aa3;
   --color-brand-blue-dark: #253a52;
+  --animate-carousel: carousel 60s linear infinite;
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
+}
+
+@keyframes carousel {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Fade the carousel's edges so logos slide in and out softly. */
+.carousel-mask {
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 8%,
+    black 92%,
+    transparent
+  );
 }
