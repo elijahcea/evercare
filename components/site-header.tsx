@@ -35,8 +35,8 @@ export function SiteHeader() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 bg-white shadow-sm">
-      <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
+    <header className="sticky top-0 z-50 border-b-2 border-brand-blue bg-brand-tint shadow-md">
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-4 sm:px-6 sm:py-5 lg:px-8">
         <Logo />
 
         <nav className="hidden items-center gap-8 lg:flex" aria-label="Primary">
@@ -44,7 +44,7 @@ export function SiteHeader() {
             <Link
               key={item.href}
               href={item.href}
-              className="text-base font-medium text-slate-700 hover:text-brand-blue"
+              className="text-base font-semibold text-brand-blue-dark hover:text-brand-blue"
             >
               {item.label}
             </Link>
@@ -67,7 +67,7 @@ export function SiteHeader() {
           </Link>
           <button
             type="button"
-            className="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-slate-200 text-slate-700 lg:hidden"
+            className="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-brand-blue/30 bg-white text-brand-blue-dark lg:hidden"
             aria-expanded={open}
             aria-controls="mobile-nav"
             onClick={() => setOpen((value) => !value)}
@@ -101,7 +101,7 @@ export function SiteHeader() {
       {open ? (
         <nav
           id="mobile-nav"
-          className="border-t border-slate-100 bg-white px-4 py-4 lg:hidden"
+          className="border-t border-brand-blue/20 bg-brand-tint px-4 py-4 lg:hidden"
           aria-label="Mobile"
         >
           <ul className="space-y-1">
@@ -109,7 +109,7 @@ export function SiteHeader() {
               <li key={item.href}>
                 <Link
                   href={item.href}
-                  className="block rounded-lg px-2 py-3 text-lg font-medium text-slate-800 hover:bg-slate-50"
+                  className="block rounded-lg px-2 py-3 text-lg font-medium text-brand-blue-dark hover:bg-white"
                   onClick={() => setOpen(false)}
                 >
                   {item.label}
@@ -119,7 +119,7 @@ export function SiteHeader() {
           </ul>
           <a
             href={`tel:${SITE.phoneTel}`}
-            className="mt-4 flex items-center justify-center gap-2 rounded-lg border border-brand-blue px-4 py-3 text-base font-semibold text-brand-blue"
+            className="mt-4 flex items-center justify-center gap-2 rounded-lg border border-brand-blue bg-white px-4 py-3 text-base font-semibold text-brand-blue"
             onClick={() => setOpen(false)}
           >
             <PhoneIcon className="h-5 w-5" />
