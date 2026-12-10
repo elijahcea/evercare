@@ -10,6 +10,7 @@
   --color-foreground: var(--foreground);
   --color-brand-blue: #0c8aa3;
   --color-brand-blue-dark: #253a52;
+  --color-brand-tint: #e2f1f4;
   --animate-carousel: carousel 60s linear infinite;
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 }
