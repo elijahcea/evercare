@@ -30,12 +30,9 @@ function CarrierTile({
       className={`shrink-0 ${hidden ? "motion-reduce:hidden" : ""}`}
       aria-hidden={hidden || undefined}
     >
-      <a
-        href={carrier.url}
-        target="_blank"
-        rel="noopener noreferrer"
+      <span
         tabIndex={hidden ? -1 : undefined}
-        title={`Visit ${carrier.name} (opens in a new tab)`}
+        title={carrier.name}
         className="flex h-20 w-44 items-center justify-center rounded-xl border border-slate-200 bg-white px-5 transition hover:border-brand-blue hover:shadow-sm"
       >
         {logo ? (
@@ -51,7 +48,7 @@ function CarrierTile({
             {carrier.name}
           </span>
         )}
-      </a>
+      </span>
     </li>
   );
 }
