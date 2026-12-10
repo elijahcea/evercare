@@ -44,7 +44,7 @@ export function SiteHeader() {
             <Link
               key={item.href}
               href={item.href}
-              className="text-base font-semibold text-brand-blue-dark hover:text-brand-blue"
+              className="text-base font-semibold text-brand-blue-dark decoration-2 underline-offset-8 hover:text-brand-blue hover:underline focus-visible:underline"
             >
               {item.label}
             </Link>

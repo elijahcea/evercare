@@ -77,8 +77,31 @@ export function Footer() {
         <div className="mt-10 border-t border-slate-200 pt-6">
           <p className="text-xs leading-5 text-slate-500">
             {SITE.name} Agency is not connected with or endorsed by the U.S.
-            government or the federal Medicare program. [Add any additional
-            licensing, disclosure, or disclaimer copy here.]
+            government or the federal Medicare program. This is an advertisement
+            for insurance. Not all plans are available in all areas. Benefits,
+            premiums, and cost-sharing may change on January 1 of each year. Not
+            all plans offer all of these benefits. Benefits may vary by carrier
+            and location. Limitations and exclusions may apply. We do not offer
+            every plan available in your area. Currently we represent multiple
+            organizations which offer several products in your area. Please
+            contact{" "}
+            <a
+              target="_blank"
+              href="https://medicare.gov"
+              className="border-b border-brand-blue"
+            >
+              Medicare.gov
+            </a>
+            , 1-800-MEDICARE, or your local State Health Insurance Assistance
+            Program (SHIP) to get information on all of your options. Plans are
+            insured or covered by a Medicare Advantage organization with a
+            Medicare contract and/or a Medicare-approved Part D sponsor.
+            Enrollment in the described plan type may be limited to certain
+            times of the year unless you qualify for a Special Enrollment
+            Period. Enrollment depends on the plan&apos;s contract renewal with
+            Medicare. The benefit information provided is a brief summary, not a
+            complete description of benefits. For more information, contact the
+            plan. Limitations, copayments, and restrictions may apply.
           </p>
           <p className="mt-3 text-xs text-slate-400">
             © {new Date().getFullYear()} {SITE.name} Agency. All rights

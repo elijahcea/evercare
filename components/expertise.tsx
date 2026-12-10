@@ -59,7 +59,14 @@ const offerings: Offering[] = [
     tileClass: "bg-emerald-100",
     icon: (
       <svg {...iconProps}>
-        <rect x="3" y="9" width="18" height="6" rx="3" transform="rotate(-45 12 12)" />
+        <rect
+          x="3"
+          y="9"
+          width="18"
+          height="6"
+          rx="3"
+          transform="rotate(-45 12 12)"
+        />
         <path strokeLinecap="round" d="m9.5 9.5 5 5" />
       </svg>
     ),
@@ -68,11 +75,14 @@ const offerings: Offering[] = [
 
 export function Expertise() {
   return (
-    <section id="plans" className="scroll-mt-28 bg-white px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
+    <section
+      id="plans"
+      className="scroll-mt-28 bg-white px-4 py-16 sm:px-6 lg:px-8 lg:py-20"
+    >
       <div className="mx-auto max-w-7xl">
         <div className="text-center">
           <p className="text-sm font-semibold tracking-widest text-brand-blue">
-            WHAT WE OFFER
+            EXPERT MEDICARE GUIDANCE
           </p>
           <h2 className="mt-3 text-3xl font-bold tracking-tight text-brand-blue-dark sm:text-4xl">
             Medicare Coverage, Made Simple
@@ -83,7 +93,7 @@ export function Expertise() {
           {offerings.map((offering) => (
             <article
               key={offering.title}
-              className={`flex flex-col rounded-3xl p-8 text-brand-blue-dark ${offering.tileClass}`}
+              className={`flex flex-col rounded-3xl border border-transparent p-8 text-brand-blue-dark transition duration-300 ease-out hover:scale-[1.03] hover:border-brand-blue hover:shadow-md focus-within:scale-[1.03] focus-within:border-brand-blue motion-reduce:transition-none motion-reduce:hover:scale-100 motion-reduce:focus-within:scale-100 ${offering.tileClass}`}
             >
               {offering.icon}
               <h3 className="mt-6 text-2xl font-bold">{offering.title}</h3>
