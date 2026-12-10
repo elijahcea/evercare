@@ -21,8 +21,8 @@ export function Footer() {
           <div>
             <Logo />
             <p className="mt-4 max-w-xs text-sm leading-6 text-slate-600">
-              Licensed insurance agents helping you find Medicare and ACA
-              health coverage that fits your needs — at no cost to you.
+              Licensed insurance agents helping you find Medicare health
+              coverage that fits your needs — at no cost to you.
             </p>
           </div>
 
@@ -64,9 +64,7 @@ export function Footer() {
             <h2 className="text-sm font-semibold text-slate-900">
               Talk to an Agent
             </h2>
-            <p className="mt-4 text-sm text-slate-600">
-              {SITE.hours}
-            </p>
+            <p className="mt-4 text-sm text-slate-600">{SITE.hours}</p>
             <a
               href={`tel:${SITE.phoneTel}`}
               className="mt-2 inline-block text-base font-semibold text-brand-blue hover:text-brand-blue-dark"
@@ -78,10 +76,9 @@ export function Footer() {
 
         <div className="mt-10 border-t border-slate-200 pt-6">
           <p className="text-xs leading-5 text-slate-500">
-            {SITE.name} Agency is not connected with or endorsed by the
-            U.S. government or the federal Medicare program.
-            [Add any additional licensing, disclosure, or disclaimer copy
-            here.]
+            {SITE.name} Agency is not connected with or endorsed by the U.S.
+            government or the federal Medicare program. [Add any additional
+            licensing, disclosure, or disclaimer copy here.]
           </p>
           <p className="mt-3 text-xs text-slate-400">
             © {new Date().getFullYear()} {SITE.name} Agency. All rights

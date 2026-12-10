@@ -12,7 +12,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "EverCare Agency | Guided Healthcare Options",
   description:
-    "Compare Medicare and ACA health insurance options with licensed agents at EverCare Agency — at no cost to you.",
+    "Compare Medicare health insurance options with licensed agents at EverCare Agency — at no cost to you.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

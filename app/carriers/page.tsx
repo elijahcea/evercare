@@ -4,7 +4,7 @@ import { PHONE_LABEL, SITE } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Carriers & Plans | EverCare Agency",
   description:
-    "See the Medicare and ACA health insurance carriers and plan types EverCare Agency can help you compare.",
+    "See Medicare health insurance carriers and plan types EverCare Agency can help you compare.",
 };
 
 const medicarePlans = [
@@ -49,8 +49,18 @@ function PlanList({ items }: { items: string[] }) {
       {items.map((item) => (
         <li key={item} className="flex items-start gap-3">
           <span className="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-brand-blue/10 text-brand-blue">
-            <svg viewBox="0 0 24 24" className="h-3 w-3" fill="none" stroke="currentColor" strokeWidth="3">
-              <path strokeLinecap="round" strokeLinejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+            <svg
+              viewBox="0 0 24 24"
+              className="h-3 w-3"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="3"
+            >
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                d="m4.5 12.75 6 6 9-13.5"
+              />
             </svg>
           </span>
           <span className="text-base text-slate-700">{item}</span>
@@ -69,9 +79,9 @@ export default function Carriers() {
             Carriers & Plans We Offer
           </h1>
           <p className="mt-5 text-lg leading-8 text-slate-600">
-            [Add an overview here describing the range of carriers your
-            agency works with and the peace of mind that comes from
-            comparing multiple options in one place.]
+            [Add an overview here describing the range of carriers your agency
+            works with and the peace of mind that comes from comparing multiple
+            options in one place.]
           </p>
         </div>
       </section>
@@ -88,8 +98,8 @@ export default function Carriers() {
             Medicare Carriers & Plans
           </h2>
           <p className="mt-4 max-w-2xl text-base leading-7 text-slate-600">
-            [Add a short description of the Medicare carriers you represent
-            and how you help clients choose between them.]
+            [Add a short description of the Medicare carriers you represent and
+            how you help clients choose between them.]
           </p>
 
           <div className="mt-10 grid gap-10 lg:grid-cols-2">
@@ -100,9 +110,7 @@ export default function Carriers() {
               <PlanList items={medicarePlans} />
             </div>
             <div>
-              <h3 className="text-lg font-semibold text-slate-900">
-                Carriers
-              </h3>
+              <h3 className="text-lg font-semibold text-slate-900">Carriers</h3>
               <CarrierGrid />
             </div>
           </div>
@@ -133,9 +141,7 @@ export default function Carriers() {
               <PlanList items={acaPlans} />
             </div>
             <div>
-              <h3 className="text-lg font-semibold text-slate-900">
-                Carriers
-              </h3>
+              <h3 className="text-lg font-semibold text-slate-900">Carriers</h3>
               <CarrierGrid />
             </div>
           </div>
@@ -148,8 +154,8 @@ export default function Carriers() {
             Not sure which plan is right for you?
           </h2>
           <p className="mt-4 text-lg text-slate-600">
-            Talk with a licensed {SITE.name} Agency agent — there&apos;s no
-            cost and no obligation.
+            Talk with a licensed {SITE.name} Agency agent — there&apos;s no cost
+            and no obligation.
           </p>
           <a
             href={`tel:${SITE.phoneTel}`}
