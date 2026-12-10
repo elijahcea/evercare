@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import { PHONE_LABEL, SITE } from "@/lib/site";
+import { Faq } from "@/components/faq";
 
 export const metadata: Metadata = {
   title: "Carriers & Plans | EverCare Agency",
   description:
-    "See Medicare health insurance carriers and plan types EverCare Agency can help you compare.",
+    "EverCare Agency's licensed agents help you compare Medicare plans from trusted insurance carriers and find coverage that fits your needs.",
 };
 
 const medicarePlans = [
@@ -76,12 +77,12 @@ export default function Carriers() {
       <section className="bg-white">
         <div className="mx-auto max-w-4xl px-4 py-14 text-center sm:px-6 lg:px-8">
           <h1 className="text-3xl font-bold tracking-tight text-brand-blue-dark sm:text-4xl">
-            Carriers & Plans We Offer
+            Carriers & Plans We Can Help You Compare
           </h1>
           <p className="mt-5 text-lg leading-8 text-slate-600">
-            [Add an overview here describing the range of carriers your agency
-            works with and the peace of mind that comes from comparing multiple
-            options in one place.]
+            Our licensed agents work with plans from a range of insurance
+            carriers and help you compare your options side by side, so you can
+            choose coverage with confidence.
           </p>
         </div>
       </section>
@@ -95,67 +96,42 @@ export default function Carriers() {
             MEDICARE
           </p>
           <h2 className="mt-4 text-2xl font-bold text-slate-900 sm:text-3xl">
-            Medicare Carriers & Plans
+            Medicare Guidance
           </h2>
           <p className="mt-4 max-w-2xl text-base leading-7 text-slate-600">
-            [Add a short description of the Medicare carriers you represent and
-            how you help clients choose between them.]
+            If you qualify for Medicare, our licensed agents can walk you
+            through the plan types below, explain how they work, and help you
+            compare plans from the carriers we work with. Coverage is provided
+            by the insurance carrier you choose.
           </p>
 
           <div className="mt-10 grid gap-10 lg:grid-cols-2">
             <div>
               <h3 className="text-lg font-semibold text-slate-900">
-                Plan Types
+                Plan Types We Can Help With
               </h3>
               <PlanList items={medicarePlans} />
             </div>
             <div>
-              <h3 className="text-lg font-semibold text-slate-900">Carriers</h3>
-              <CarrierGrid />
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section
-        id="aca"
-        className="scroll-mt-28 border-t border-slate-100 bg-white px-4 py-14 sm:px-6 lg:px-8"
-      >
-        <div className="mx-auto max-w-5xl">
-          <p className="inline-flex rounded-full bg-brand-blue/10 px-3 py-1 text-xs font-semibold tracking-wide text-brand-blue-dark">
-            ACA HEALTH INSURANCE
-          </p>
-          <h2 className="mt-4 text-2xl font-bold text-slate-900 sm:text-3xl">
-            ACA Carriers & Plans
-          </h2>
-          <p className="mt-4 max-w-2xl text-base leading-7 text-slate-600">
-            [Add a short description of the ACA marketplace carriers you
-            represent and what makes your guidance valuable.]
-          </p>
-
-          <div className="mt-10 grid gap-10 lg:grid-cols-2">
-            <div>
               <h3 className="text-lg font-semibold text-slate-900">
-                Plan Types
+                Carriers We Work With
               </h3>
-              <PlanList items={acaPlans} />
-            </div>
-            <div>
-              <h3 className="text-lg font-semibold text-slate-900">Carriers</h3>
               <CarrierGrid />
             </div>
           </div>
         </div>
       </section>
 
-      <section className="border-t border-slate-100 bg-slate-50">
+      <Faq />
+
+      <section className="border-t border-slate-100 bg-brand-tint">
         <div className="mx-auto max-w-3xl px-4 py-14 text-center sm:px-6">
           <h2 className="text-2xl font-bold text-slate-900 sm:text-3xl">
             Not sure which plan is right for you?
           </h2>
           <p className="mt-4 text-lg text-slate-600">
-            Talk with a licensed {SITE.name} Agency agent — there&apos;s no cost
-            and no obligation.
+            Talk with a licensed {SITE.name} Agency agent. We&apos;ll help you
+            review your options at no cost and with no obligation.
           </p>
           <a
             href={`tel:${SITE.phoneTel}`}

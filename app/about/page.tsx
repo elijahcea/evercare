@@ -40,8 +40,8 @@ export default function About() {
             About {SITE.name} Agency
           </h1>
           <p className="mt-5 text-lg leading-8 text-slate-600">
-            [Add a mission statement here — a few sentences describing why
-            your agency exists and who you help.]
+            [Add a mission statement here — a few sentences describing why your
+            agency exists and who you help.]
           </p>
         </div>
       </section>
@@ -68,8 +68,8 @@ export default function About() {
               What We Stand For
             </h2>
             <p className="mt-4 text-base leading-7 text-slate-600">
-              [Add an introduction to the values that guide how your agents
-              work with clients.]
+              [Add an introduction to the values that guide how your agents work
+              with clients.]
             </p>
           </div>
 
@@ -80,8 +80,18 @@ export default function About() {
                 className="rounded-2xl border border-slate-200 p-6 text-center"
               >
                 <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-xl bg-brand-blue/10 text-brand-blue">
-                  <svg viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="1.6">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M12 9v3.75m9-.75a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9 3.75h.008v.008H12v-.008Z" />
+                  <svg
+                    viewBox="0 0 24 24"
+                    className="h-6 w-6"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.6"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      d="M12 9v3.75m9-.75a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9 3.75h.008v.008H12v-.008Z"
+                    />
                   </svg>
                 </div>
                 <h3 className="mt-4 text-lg font-semibold text-slate-900">
@@ -124,7 +134,7 @@ export default function About() {
         </div>
       </section>
 
-      <section className="border-t border-slate-100 bg-white">
+      <section className="border-t border-slate-100 bg-brand-tint">
         <div className="mx-auto max-w-3xl px-4 py-14 text-center sm:px-6">
           <h2 className="text-2xl font-bold text-slate-900 sm:text-3xl">
             Ready to talk with a licensed agent?

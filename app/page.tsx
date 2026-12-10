@@ -1,6 +1,8 @@
 import { CarrierCarousel } from "@/components/carrier-carousel";
 import { Expertise } from "@/components/expertise";
+import { Faq } from "@/components/faq";
 import { Hero } from "@/components/hero";
+import { WhyEverCare } from "@/components/why-evercare";
 import { PHONE_LABEL, SITE } from "@/lib/site";
 
 export default function Home() {
@@ -9,29 +11,22 @@ export default function Home() {
       <Hero />
       <CarrierCarousel />
       <Expertise />
-      <section
-        id="contact"
-        className="scroll-mt-28 border-t border-slate-100 bg-slate-50"
-      >
+      <WhyEverCare />
+      <Faq />
+      <section className="border-t border-slate-100 bg-slate-100">
         <div className="mx-auto max-w-3xl px-4 py-14 text-center sm:px-6">
-          <p className="text-sm font-semibold text-brand-blue">
-            LICENSED SUPPORT
-          </p>
-          <h2 className="mt-3 text-2xl font-bold text-slate-900 sm:text-3xl">
-            Talk with an EverCare Agency agent
+          <h2 className="text-2xl font-bold text-slate-900 sm:text-3xl">
+            Ready to talk with a licensed agent?
           </h2>
-          <p className="mt-4 text-base text-slate-600">
-            Have questions about Medicare coverage? Call a licensed insurance
-            agent during business hours ({SITE.hours}).
+          <p className="mt-4 text-lg text-slate-600">
+            We&apos;re here to help, at no cost to you.
           </p>
-          <div className="mt-6 flex justify-center">
-            <a
-              href={`tel:${SITE.phoneTel}`}
-              className="inline-flex rounded-lg bg-brand-blue px-5 py-3 text-sm font-semibold text-white hover:bg-brand-blue-dark"
-            >
-              Call {PHONE_LABEL}
-            </a>
-          </div>
+          <a
+            href={`tel:${SITE.phoneTel}`}
+            className="mt-6 inline-flex rounded-lg bg-brand-blue px-6 py-3 text-base font-semibold text-white hover:bg-brand-blue-dark"
+          >
+            Call {PHONE_LABEL}
+          </a>
         </div>
       </section>
     </main>
