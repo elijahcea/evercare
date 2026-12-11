@@ -75,7 +75,7 @@ export default function Privacy() {
     <LegalPage
       title="Privacy Policy"
       updated="December 11, 2026"
-      intro="The EverCare Agency LLC and our affiliates and subsidiaries (collectively, “EverCare Agency,” “we,” or “us”) respect and value your privacy. This Privacy Policy explains the kinds of information we may collect, and how we intend to use and share that information when you vist our website or contact us about Medicare and health insurance products.. By using our website or services, you agree to the collection and use of information in accordance with this policy. If you do not agree, please do not use our website."
+      intro="The EverCare Insurance Agency and our affiliates and subsidiaries (collectively, “EverCare Agency,” “we,” or “us”) respect and value your privacy. This Privacy Policy explains the kinds of information we may collect, and how we intend to use and share that information when you vist our website or contact us about Medicare and health insurance products.. By using our website or services, you agree to the collection and use of information in accordance with this policy. If you do not agree, please do not use our website."
       sections={sections}
     />
   );

@@ -55,7 +55,7 @@ export default function Terms() {
     <LegalPage
       title="Terms & Conditions"
       updated="December 11, 2026"
-      intro="These Terms and Conditions (“Terms”) govern your use of the website at evercareagency.com, operated by EverCare Agency LLC (“EverCare Agency,” “we,” “us,” or “our”), an independent insurance agency. By using the website, you agree to these Terms. If you do not agree, please do not use the website. These Terms apply only to the website and to general use of our website. Telephone services are also described below."
+      intro="These Terms and Conditions (“Terms”) govern your use of the website at evercareagency.com, operated by EverCare Insurance Agency (“EverCare Insurance Agency,” “we,” “us,” or “our”), an independent insurance agency. By using the website, you agree to these Terms. If you do not agree, please do not use the website. These Terms apply only to the website and to general use of our website. Telephone services are also described below."
       sections={sections}
     />
   );
