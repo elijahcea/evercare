@@ -3,8 +3,6 @@
 import type { ImageLoaderProps } from "next/image";
 
 const CLOUD_NAME = process.env.NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME;
-/** Folder the images were uploaded to by scripts/upload-images.mjs. */
-const FOLDER = process.env.NEXT_PUBLIC_CLOUDINARY_FOLDER ?? "evercare";
 
 /**
  * Turns a local path like `/images/hero.jpg` into a Cloudinary delivery URL
@@ -30,5 +28,5 @@ export default function cloudinaryLoader({
 
   const img = src.split("/").pop();
 
-  return `https://res.cloudinary.com/${CLOUD_NAME}/image/upload/${transforms}/${FOLDER}/${img}`;
+  return `https://res.cloudinary.com/${CLOUD_NAME}/image/upload/${transforms}/${img}`;
 }
