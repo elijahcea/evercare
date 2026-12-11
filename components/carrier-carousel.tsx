@@ -1,28 +1,11 @@
-import fs from "node:fs";
-import path from "node:path";
 import Image from "next/image";
 import { CARRIERS, type Carrier } from "@/lib/carriers";
 
-const LOGO_DIR = path.join(process.cwd(), "public", "images", "carriers");
-const LOGO_EXTENSIONS = ["svg", "png", "webp", "jpg", "jpeg"];
-
-/** Finds a logo file for the carrier in public/images/carriers/, if one exists. */
-function findLogo(slug: string): string | null {
-  for (const ext of LOGO_EXTENSIONS) {
-    if (fs.existsSync(path.join(LOGO_DIR, `${slug}.${ext}`))) {
-      return `/images/carriers/${slug}.${ext}`;
-    }
-  }
-  return null;
-}
-
 function CarrierTile({
   carrier,
-  logo,
   hidden,
 }: {
   carrier: Carrier;
-  logo: string | null;
   hidden?: boolean;
 }) {
   return (
@@ -35,9 +18,9 @@ function CarrierTile({
         title={carrier.name}
         className="flex h-20 w-44 items-center justify-center rounded-xl border border-slate-200 bg-white px-5 transition hover:border-brand-blue hover:shadow-sm"
       >
-        {logo ? (
+        {carrier.logo ? (
           <Image
-            src={logo}
+            src={carrier.logo}
             alt={carrier.name}
             width={144}
             height={48}
@@ -54,11 +37,6 @@ function CarrierTile({
 }
 
 export function CarrierCarousel() {
-  const carriers = CARRIERS.map((carrier) => ({
-    carrier,
-    logo: findLogo(carrier.slug),
-  }));
-
   return (
     <section
       aria-labelledby="carriers-heading"
@@ -76,14 +54,13 @@ export function CarrierCarousel() {
       <div className="carousel-mask group mt-8 overflow-hidden motion-reduce:overflow-x-auto">
         {/* The list is rendered twice so the scroll loops seamlessly. */}
         <ul className="flex w-max gap-4 pr-4 animate-carousel group-hover:[animation-play-state:paused] group-focus-within:[animation-play-state:paused] motion-reduce:animate-none">
-          {carriers.map(({ carrier, logo }) => (
-            <CarrierTile key={carrier.slug} carrier={carrier} logo={logo} />
+          {CARRIERS.map((carrier) => (
+            <CarrierTile key={carrier.slug} carrier={carrier} />
           ))}
-          {carriers.map(({ carrier, logo }) => (
+          {CARRIERS.map((carrier) => (
             <CarrierTile
               key={`${carrier.slug}-copy`}
               carrier={carrier}
-              logo={logo}
               hidden
             />
           ))}
