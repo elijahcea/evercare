@@ -69,7 +69,7 @@ export function CarrierCarousel() {
           id="carriers-heading"
           className="text-center text-sm font-semibold tracking-wide text-brand-blue-dark"
         >
-          WE WORK WITH {CARRIERS.length} TRUSTED INSURANCE CARRIERS
+          WE WORK WITH TRUSTED INSURANCE CARRIERS
         </h2>
       </div>
 
