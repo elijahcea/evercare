@@ -28,5 +28,7 @@ export default function cloudinaryLoader({
     quality ? `q_${quality}` : "q_auto",
   ].join(",");
 
-  return `https://res.cloudinary.com/${CLOUD_NAME}/image/upload/${transforms}/${FOLDER}/${src}`;
+  const img = src.split("/").pop();
+
+  return `https://res.cloudinary.com/${CLOUD_NAME}/image/upload/${transforms}/${FOLDER}/${img}`;
 }
