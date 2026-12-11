@@ -9,21 +9,24 @@ export const metadata: Metadata = {
 
 const values = [
   {
-    title: "[Value One]",
-    description: "[Describe this value and what it means for your clients.]",
+    title: "Client First",
+    description:
+      "Our agents understand the importance of quality healthcare. We want to find the right plan for your healthcare needs.",
   },
   {
-    title: "[Value Two]",
-    description: "[Describe this value and what it means for your clients.]",
+    title: "Premium Support",
+    description:
+      "The enrollment process can be daunting. Our agents make the experience seamless and are a resource to you long after enrollment.",
   },
   {
-    title: "[Value Three]",
-    description: "[Describe this value and what it means for your clients.]",
+    title: "Industry Experts",
+    description:
+      "We use our Medicare expertise to empower you to make a well-informed decision on your healthcare.",
   },
 ];
 
 const team = [
-  { name: "[Agent Name]", title: "[Title / Role]" },
+  { name: "Caleb Cea", title: "Co-founder / Licensed Agent" },
   { name: "[Agent Name]", title: "[Title / Role]" },
   { name: "[Agent Name]", title: "[Title / Role]" },
 ];
@@ -68,8 +71,9 @@ export default function About() {
               What We Stand For
             </h2>
             <p className="mt-4 text-base leading-7 text-slate-600">
-              [Add an introduction to the values that guide how your agents work
-              with clients.]
+              Our goal is to make the enrollment process as simple as possible,
+              while providing you with the information you need to confidently
+              choose the right plan.
             </p>
           </div>
 
@@ -113,7 +117,7 @@ export default function About() {
               Meet Our Team
             </h2>
             <p className="mt-4 text-base leading-7 text-slate-600">
-              [Add a short intro to your licensed agents here.]
+              Meet a few of the team members ready to assist you.
             </p>
           </div>
 

@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { PHONE_LABEL, SITE } from "@/lib/site";
 import { Faq } from "@/components/faq";
+import { CARRIERS } from "@/lib/carriers";
 
 export const metadata: Metadata = {
   title: "Carriers & Plans | EverCare Agency",
@@ -14,30 +16,27 @@ const medicarePlans = [
   "Prescription Drug Coverage (Part D)",
 ];
 
-const acaPlans = [
-  "Individual & Family Plans",
-  "Special Enrollment Periods",
-  "Premium Tax Credits & Subsidies",
-];
-
-const placeholderCarriers = [
-  "Carrier Name",
-  "Carrier Name",
-  "Carrier Name",
-  "Carrier Name",
-  "Carrier Name",
-  "Carrier Name",
-];
-
 function CarrierGrid() {
   return (
     <div className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3">
-      {placeholderCarriers.map((carrier, index) => (
+      {CARRIERS.slice(0, 6).map((carrier, index) => (
         <div
           key={index}
           className="flex h-24 items-center justify-center rounded-xl border border-dashed border-slate-300 bg-white px-4 text-center text-sm font-medium text-slate-400"
         >
-          {carrier}
+          {carrier.logo ? (
+            <Image
+              src={carrier.logo}
+              alt={carrier.name}
+              width={144}
+              height={48}
+              className="h-12 w-auto max-w-full object-contain"
+            />
+          ) : (
+            <span className="text-center text-sm font-semibold text-slate-600">
+              {carrier.name}
+            </span>
+          )}
         </div>
       ))}
     </div>
@@ -76,8 +75,11 @@ export default function Carriers() {
     <main className="flex-1">
       <section className="bg-white">
         <div className="mx-auto max-w-4xl px-4 py-14 text-center sm:px-6 lg:px-8">
-          <h1 className="text-3xl font-bold tracking-tight text-brand-blue-dark sm:text-4xl">
-            Carriers & Plans We Can Help You Compare
+          <p className="inline-flex items-center gap-2 rounded-full bg-brand-blue/10 px-3 py-1 text-xs font-semibold tracking-wide text-brand-blue-dark">
+            MEDICARE EXPERTS
+          </p>
+          <h1 className="mt-5 text-3xl font-bold tracking-tight text-brand-blue-dark sm:text-4xl">
+            Support You Can Trust
           </h1>
           <p className="mt-5 text-lg leading-8 text-slate-600">
             Our licensed agents work with plans from a range of insurance
