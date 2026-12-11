@@ -5,8 +5,9 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
+    "start": "npx serve@latest out",
+    "lint": "eslint",
+    "images:upload": "node --env-file=.env.local scripts/upload-images.mjs"
   },
   "dependencies": {
     "lucide-react": "^1.40.0",
