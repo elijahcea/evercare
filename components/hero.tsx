@@ -50,8 +50,8 @@ export function Hero() {
           <div className="grid aspect-[6/5] grid-cols-2 grid-rows-2 gap-3 sm:gap-4">
             <div className="relative row-span-2 overflow-hidden rounded-3xl bg-slate-100">
               <Image
-                src="/images/hero-couple-walking.jpg"
-                alt="An older couple walking arm in arm down a tree-lined road"
+                src="/images/hero-women-outdoors.webp"
+                alt="A smiling woman taking an elderly women in a wheelchair on a walk outdoors"
                 fill
                 priority
                 className="object-cover object-[38%_50%]"
@@ -60,8 +60,8 @@ export function Hero() {
             </div>
             <div className="relative overflow-hidden rounded-3xl bg-slate-100">
               <Image
-                src="/images/hero-woman-outdoors.jpg"
-                alt="A smiling older woman outdoors on an autumn day"
+                src="/images/hero-couple-sitting.webp"
+                alt="An elderly couple sitting on a bench facing mountains"
                 fill
                 priority
                 className="object-cover object-[48%_40%]"
@@ -70,8 +70,8 @@ export function Hero() {
             </div>
             <div className="relative overflow-hidden rounded-3xl bg-slate-100">
               <Image
-                src="/images/hero-woman-home.jpg"
-                alt="A smiling older woman at home in a bright living room"
+                src="/images/hero-woman-outdoors.webp"
+                alt="A smiling older woman outdoors"
                 fill
                 priority
                 className="object-cover object-[56%_30%]"

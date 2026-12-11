@@ -87,7 +87,7 @@ export function WhyEverCare() {
           <div className="relative aspect-4/3 overflow-hidden rounded-3xl bg-white lg:col-span-5 lg:aspect-4/5">
             {/* Photo: Centre for Ageing Better on Unsplash (Unsplash License) */}
             <Image
-              src="/images/why-evercare-phone.jpg"
+              src="/images/why-evercare-phone.webp"
               alt="A smiling older woman on a phone call while using her laptop"
               fill
               className="object-cover object-[62%_50%]"
